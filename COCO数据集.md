@@ -4,23 +4,15 @@
 
 目录结构
 
-```JSON
-coco
-  ├── annotations
-  │   ├── stuff_train2014.json
-  │   ├── stuff_train2017.json
-  │   ├── stuff_val2014.json
-  │   ├── stuff_val2017.json
-  │   |   ...
-  ├── train2017
-  │   ├── 000000000009.jpg
-  │   ├── 000000580008.jpg
-  │   |   ...
-  ├── val2017
-  │   ├── 000000000139.jpg
-  │   ├── 000000000285.jpg
-  │   |   ...
-  |   ...
+```yml
+coco_dir
+ ├── annotations
+ │   └── stuff_images.json
+ └── images
+     ├── 1.jpg
+     ├── 2.jpg
+     ├── ...jpg
+     └── xxx.jpg
 ```
 
 Demo:
