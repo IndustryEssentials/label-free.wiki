@@ -1,5 +1,5 @@
 ## VOC数据集
-
+### 目标检测
 文件结构：
 
 ```nginx
@@ -50,4 +50,30 @@ xml格式：
   </object>
 </annotation>
 ```
-
+### 语义分割
+目录结构
+```
+taskname.zip/
+├── labelmap.txt # optional, required for non-VOC labels
+├── ImageSets/
+│   └── Segmentation/
+│       └── default.txt # list of image names without extension
+├── SegmentationClass/ # merged class masks
+│   ├── image1.png
+│   └── image2.png
+└── SegmentationObject/ # merged instance masks
+    ├── image1.png
+    └── image2.png
+```
+labelmap.txt格式
+```
+# labelmap.txt
+# label : color (RGB) : 'body' parts : actions
+background:0,128,0::
+aeroplane:10,10,128::
+bicycle:10,128,0::
+bird:0,108,128::
+boat:108,0,100::
+bottle:18,0,8::
+bus:12,28,0::
+```
