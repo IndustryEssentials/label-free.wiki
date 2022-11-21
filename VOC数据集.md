@@ -53,17 +53,17 @@ xml格式：
 ### 语义分割
 目录结构
 ```
-taskname.zip/
-├── labelmap.txt # optional, required for non-VOC labels
-├── ImageSets/
-│   └── Segmentation/
-│       └── default.txt # list of image names without extension
-├── SegmentationClass/ # merged class masks
-│   ├── image1.png
-│   └── image2.png
-└── SegmentationObject/ # merged instance masks
-    ├── image1.png
-    └── image2.png
+demo_dir
+ ├── annotations
+ │   ├── labelmap.txt
+ │   └── SegmentationClass
+ │       ├── 1.png
+ │       ├── 2.png
+ │       └── 3.png
+ └── images
+     ├── 1.jpg
+     ├── 2.jpg
+     └── 3.jpg
 ```
 labelmap.txt格式
 ```
