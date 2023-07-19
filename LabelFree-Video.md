@@ -16,6 +16,8 @@ annotations
         "data": {
             "video": "http://192.168.12.137:9000/asiatrip/1258/raw_data/videos/person2_1920_1080_24fps.mp4"
         },
+        "width": 1920,  # 视频宽
+        "height": 1080,  # 视频高
         "annotations": [
             {
                 "completed_by": "liu.zongze@intellif.com",
@@ -28,24 +30,24 @@ annotations
                         "origin": "manual",
                         "value": {
                             "framesCount": 464,
-                            "duration": 19.333332,
+                            "duration": 19.333332,  # 单位s
                             "labels": [
                                 "人"
                             ],
                             "sequence": [
                                 {
-                                    "frame": 1,
-                                    "enabled": true,
-                                    "time": 0.041666,
+                                    "frame": 0,  # 帧序号
+                                    "enabled": true,  # 目标在视频中为true,消失为False
+                                    "time": 0.041666,  # 帧对应的视频时间
                                     "is_reflected": false,
                                     "rotation": 0,
-                                    "x": 26.07296137339056,
-                                    "y": 44.754411063423944,
-                                    "width": 11.802575107296141,
-                                    "height": 55.12637100619933
+                                    "x": 26.07296137339056,  # 框的x坐标与视频宽的百分比
+                                    "y": 44.754411063423944,  # 框的y坐标与视频高的百分比
+                                    "width": 11.802575107296141,  # 框的宽与视频宽的百分比
+                                    "height": 55.12637100619933  # 框的高与视频高的百分比
                                 },
                                 {
-                                    "frame": 23,
+                                    "frame": 22,
                                     "enabled": true,
                                     "time": 0.958333,
                                     "is_reflected": false,
@@ -56,7 +58,7 @@ annotations
                                     "height": 55.12637100619933
                                 },
                                 {
-                                    "frame": 31,
+                                    "frame": 30,
                                     "enabled": true,
                                     "time": 1.291666,
                                     "is_reflected": false,
@@ -67,7 +69,7 @@ annotations
                                     "height": 53.981878874582726
                                 },
                                 {
-                                    "frame": 39,
+                                    "frame": 38,
                                     "enabled": true,
                                     "time": 1.625,
                                     "is_reflected": false,
@@ -78,7 +80,7 @@ annotations
                                     "height": 53.02813543156888
                                 },
                                 {
-                                    "frame": 48,
+                                    "frame": 47,
                                     "enabled": true,
                                     "time": 2.0,
                                     "is_reflected": false,
@@ -89,7 +91,7 @@ annotations
                                     "height": 53.79113018597997
                                 },
                                 {
-                                    "frame": 66,
+                                    "frame": 65,
                                     "enabled": true,
                                     "time": 2.75,
                                     "is_reflected": false,
@@ -100,7 +102,7 @@ annotations
                                     "height": 53.791130185979995
                                 },
                                 {
-                                    "frame": 82,
+                                    "frame": 81,
                                     "enabled": true,
                                     "time": 3.416666,
                                     "is_reflected": false,
@@ -111,7 +113,7 @@ annotations
                                     "height": 53.79113018598001
                                 },
                                 {
-                                    "frame": 88,
+                                    "frame": 87,
                                     "enabled": true,
                                     "time": 3.666666,
                                     "is_reflected": false,
@@ -138,7 +140,7 @@ annotations
                             ],
                             "sequence": [
                                 {
-                                    "frame": 1,
+                                    "frame": 0,
                                     "enabled": true,
                                     "time": 0.041666,
                                     "is_reflected": false,
@@ -149,7 +151,7 @@ annotations
                                     "height": 40.820219360991885
                                 },
                                 {
-                                    "frame": 11,
+                                    "frame": 10,
                                     "enabled": true,
                                     "time": 0.458333,
                                     "is_reflected": false,
@@ -160,7 +162,7 @@ annotations
                                     "height": 40.82021936099179
                                 },
                                 {
-                                    "frame": 17,
+                                    "frame": 16,
                                     "enabled": true,
                                     "time": 0.708333,
                                     "is_reflected": false,
@@ -171,7 +173,7 @@ annotations
                                     "height": 40.82021936099178
                                 },
                                 {
-                                    "frame": 27,
+                                    "frame": 26,
                                     "enabled": true,
                                     "time": 1.125,
                                     "is_reflected": false,
