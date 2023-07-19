@@ -1,8 +1,192 @@
-目录结构
+# 目录结构
 ```
 videos
     1.mp4
     2.mp4
 annotations
     result.json
+```
+
+# json文件格式
+```json
+[
+    {
+        "id": 4593,
+        "file_upload": "person2_1920_1080_24fps.mp4",
+        "data": {
+            "video": "http://192.168.12.137:9000/asiatrip/1258/raw_data/videos/person2_1920_1080_24fps.mp4"
+        },
+        "annotations": [
+            {
+                "completed_by": "liu.zongze@intellif.com",
+                "result": [
+                    {
+                        "from_name": "box",
+                        "to_name": "video",
+                        "id": "0bf4f9f2-1af3-41cf-9945-31ede43abf5d",
+                        "type": "videorectangle",
+                        "origin": "manual",
+                        "value": {
+                            "framesCount": 464,
+                            "duration": 19.333332,
+                            "labels": [
+                                "人"
+                            ],
+                            "sequence": [
+                                {
+                                    "frame": 1,
+                                    "enabled": true,
+                                    "time": 0.041666,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 26.07296137339056,
+                                    "y": 44.754411063423944,
+                                    "width": 11.802575107296141,
+                                    "height": 55.12637100619933
+                                },
+                                {
+                                    "frame": 23,
+                                    "enabled": true,
+                                    "time": 0.958333,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 27.03862660944207,
+                                    "y": 44.754411063423916,
+                                    "width": 10.836909871244616,
+                                    "height": 55.12637100619933
+                                },
+                                {
+                                    "frame": 31,
+                                    "enabled": true,
+                                    "time": 1.291666,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 27.038626609442076,
+                                    "y": 45.898903195040525,
+                                    "width": 10.836909871244611,
+                                    "height": 53.981878874582726
+                                },
+                                {
+                                    "frame": 39,
+                                    "enabled": true,
+                                    "time": 1.625,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 27.03862660944208,
+                                    "y": 46.852646638054345,
+                                    "width": 10.836909871244616,
+                                    "height": 53.02813543156888
+                                },
+                                {
+                                    "frame": 48,
+                                    "enabled": true,
+                                    "time": 2.0,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 28.11158798283265,
+                                    "y": 46.08965188364326,
+                                    "width": 9.871244635193115,
+                                    "height": 53.79113018597997
+                                },
+                                {
+                                    "frame": 66,
+                                    "enabled": true,
+                                    "time": 2.75,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 26.60313052259533,
+                                    "y": 46.08965188364326,
+                                    "width": 11.3797020954304,
+                                    "height": 53.791130185979995
+                                },
+                                {
+                                    "frame": 82,
+                                    "enabled": true,
+                                    "time": 3.416666,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 26.07296137339059,
+                                    "y": 46.08965188364326,
+                                    "width": 11.909871244635125,
+                                    "height": 53.79113018598001
+                                },
+                                {
+                                    "frame": 88,
+                                    "enabled": true,
+                                    "time": 3.666666,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 26.07296137339059,
+                                    "y": 46.4711492608488,
+                                    "width": 11.909871244635125,
+                                    "height": 53.40963280877447
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "from_name": "box",
+                        "to_name": "video",
+                        "id": "7a8d94a4-76fa-4e7c-ad06-fffd72991995",
+                        "type": "videorectangle",
+                        "origin": "manual",
+                        "value": {
+                            "framesCount": 464,
+                            "duration": 19.333332,
+                            "labels": [
+                                "车"
+                            ],
+                            "sequence": [
+                                {
+                                    "frame": 1,
+                                    "enabled": true,
+                                    "time": 0.041666,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 45.81545064377677,
+                                    "y": 38.07820696232714,
+                                    "width": 47.532188841201695,
+                                    "height": 40.820219360991885
+                                },
+                                {
+                                    "frame": 11,
+                                    "enabled": true,
+                                    "time": 0.458333,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 45.49356223175963,
+                                    "y": 38.0782069623269,
+                                    "width": 46.88841201716729,
+                                    "height": 40.82021936099179
+                                },
+                                {
+                                    "frame": 17,
+                                    "enabled": true,
+                                    "time": 0.708333,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 44.957081545064355,
+                                    "y": 38.078206962326895,
+                                    "width": 47.42489270386257,
+                                    "height": 40.82021936099178
+                                },
+                                {
+                                    "frame": 27,
+                                    "enabled": true,
+                                    "time": 1.125,
+                                    "is_reflected": false,
+                                    "rotation": 0,
+                                    "x": 44.09871244635187,
+                                    "y": 38.078206962326874,
+                                    "width": 47.85407725321882,
+                                    "height": 40.82021936099176
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+]
 ```
