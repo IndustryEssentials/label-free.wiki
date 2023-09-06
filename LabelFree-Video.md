@@ -35,7 +35,7 @@ annotations
                             "labels": [
                                 "人"
                             ],
-                            "sequence": [  # 时间线
+                            "sequence": [  # 时间线(轨迹)
                                 {
                                     "frame": 0,  # 帧序号
                                     "enabled": true,  # 目标在视频中为true,消失为False
