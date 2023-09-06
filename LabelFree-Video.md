@@ -26,6 +26,7 @@ annotations
                         "from_name": "box",
                         "to_name": "video",
                         "id": "0bf4f9f2-1af3-41cf-9945-31ede43abf5d",
+                        "track_id": "12",  # 轨迹id,相同的id表示同一个目标
                         "type": "videorectangle",
                         "origin": "manual",
                         "value": {
